@@ -1,8 +1,11 @@
-# Documents
+# Dokumente
 
-## Bookstudy
+## Buchstudium
 
-The "Our Kingdom Ministry" lists the books we studied back to 1988, so I made a list and document to see what we studied, some a second time, and how it changed from a separate day in the week in small groups for about an hour to a 30 minute part during the midweek meeting.
+*Unser Königreichsdienst* listet die studierten Bücher bis 1988 zurück. Diese Dokumente zeigen, was wir studiert haben, welche Publikationen mehrfach behandelt wurden und wie sich das Buchstudium von einem separaten wöchentlichen Treffen in kleinen Gruppen (ca. eine Stunde) zu einem 30-minütigen Programmpunkt in der Zusammenkunft unter der Woche entwickelt hat.
 
-[bookstudy.pdf](bookstudy.pdf)
-
+- [bookstudy.pdf](bookstudy.pdf) – vollständige Übersicht (PDF)
+- [bookstudy_short.pdf](bookstudy_short.pdf) – Kurzübersicht (PDF)
+- [bookstudy_graph.pdf](bookstudy_graph.pdf) – Grafik als PDF
+- [bookstudy_graph.svg](bookstudy_graph.svg) – Grafik als SVG
+- [bookstudy.jpg](bookstudy.jpg) – Übersichtsabbildung (JPG)
