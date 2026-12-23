@@ -56,6 +56,8 @@ Hintergrundinformationen, die Grafik und die Übersicht über organisatorische �
 
 ## Dateien
 
-- [buchstudium.csv](buchstudium.csv) – tabellarische Quelldaten
-- [buchstudium.xlsx](buchstudium.xlsx) – Tabellenkalkulation mit eingebetteten WOL-Hyperlinks
+- [buchstudium.xlsx](buchstudium.xlsx) – Tabellenkalkulation mit drei Tabs (`buchstudium`, `bookstudy`, `hoc-sach`) und WOL-Hyperlinks in der jeweiligen Sprache
+- [buchstudium.csv](buchstudium.csv) – deutsche Quelldaten (entspricht Tab `buchstudium`)
+- [bookstudy.csv](bookstudy.csv) – englische Daten (entspricht Tab `bookstudy`)
+- [hoc-sach.csv](hoc-sach.csv) – vietnamesische Daten (entspricht Tab `hoc-sach`)
 - [main.zig](main.zig) – konvertiert `buchstudium.csv` in eine Markdown-Tabelle (`buchstudium.md`)

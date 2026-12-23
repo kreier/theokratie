@@ -93,12 +93,12 @@ pub fn main() !void {
     var col_idx: usize = 0;
     while (try nextCsvField(row_alloc, header_row, &header_pos)) |col| {
         const trimmed = std.mem.trim(u8, col, " ");
-        if (std.mem.eql(u8, trimmed, "startdate")) startdate_idx = col_idx;
-        if (std.mem.eql(u8, trimmed, "code")) code_idx = col_idx;
-        if (std.mem.eql(u8, trimmed, "title")) title_idx = col_idx;
-        if (std.mem.eql(u8, trimmed, "pages")) pages_idx = col_idx;
-        if (std.mem.eql(u8, trimmed, "chapters")) chapters_idx = col_idx;
-        if (std.mem.eql(u8, trimmed, "notes")) notes_idx = col_idx;
+        if (std.mem.eql(u8, trimmed, "startdate") or std.mem.eql(u8, trimmed, "Startdatum") or std.mem.eql(u8, trimmed, "Start Date")) startdate_idx = col_idx;
+        if (std.mem.eql(u8, trimmed, "code") or std.mem.eql(u8, trimmed, "Code")) code_idx = col_idx;
+        if (std.mem.eql(u8, trimmed, "title") or std.mem.eql(u8, trimmed, "Publikation") or std.mem.eql(u8, trimmed, "Publication")) title_idx = col_idx;
+        if (std.mem.eql(u8, trimmed, "pages") or std.mem.eql(u8, trimmed, "Seiten") or std.mem.eql(u8, trimmed, "Pages")) pages_idx = col_idx;
+        if (std.mem.eql(u8, trimmed, "chapters") or std.mem.eql(u8, trimmed, "Kapitel") or std.mem.eql(u8, trimmed, "Chapters")) chapters_idx = col_idx;
+        if (std.mem.eql(u8, trimmed, "notes") or std.mem.eql(u8, trimmed, "Notizen") or std.mem.eql(u8, trimmed, "Notes")) notes_idx = col_idx;
         col_idx += 1;
     }
 
